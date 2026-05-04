@@ -1,0 +1,41 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments and tooling caches
+.venv/
+venv/
+env/
+.python-version
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ROS2 colcon output
+install/
+log/
+
+# IDE/editor files
+.idea/
+*.swp
+*.swo
+*~
+
+# VS Code generated database files
+.vscode/*.db
+.vscode/*.db-*
+
+# OS files
+.DS_Store
+Thumbs.db

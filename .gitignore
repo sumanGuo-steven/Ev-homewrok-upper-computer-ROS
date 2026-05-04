@@ -36,6 +36,10 @@ log/
 .vscode/*.db
 .vscode/*.db-*
 
+# Ignore VS Code project settings in all subfolders
+.vscode/
+**/.vscode/
+
 # OS files
 .DS_Store
 Thumbs.db
